@@ -1,5 +1,4 @@
-#           SS.FF.HH
-# Version: V01.01.00
+# Version: V01.02.00
 
 #################################################################################
 # Global                                                                        #
@@ -119,7 +118,6 @@
 /[Ff]irmware/**/.projectlinkstore
 
 # Zephyr
-/[Ff]irmware/**/*.cmd
 /[Ff]irmware/**/*.log
 /[Ff]irmware/**/*.pyc
 /[Ff]irmware/**/*.swp
@@ -274,7 +272,8 @@
 /[Ss]oftware/Application/[Bb]uild/
 /[Ss]oftware/Application/**/android/app/{debug,profile,release}/
     # macOS
-/[Ss]oftware/**/macos/Flutter/GeneratedPluginRegistrant.swift
+/[Ss]oftware//Application/**/macos/Flutter/GeneratedPluginRegistrant.swift
+/[Ss]oftware/Application/**/app/.cxx
 
 # Unity
 /[Ss]oftware/Application/**/[Aa]ssets/AssetStoreTools*
